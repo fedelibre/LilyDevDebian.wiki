@@ -4,10 +4,10 @@ Here's how to compile LilyPond with guile-2:
 
 ```
 cd $LILYPOND_GIT
-git checkout -b dev/guile-v2-work
+./autogen.sh --noconfigure
+git checkout dev/guile-v2-work
 mkdir build/
 cd build/
 ../configure --enable-guile2
 make -j3
 ```
-

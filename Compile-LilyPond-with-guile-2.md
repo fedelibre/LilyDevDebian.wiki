@@ -4,8 +4,8 @@ Here's how to compile LilyPond with guile-2:
 
 ```
 cd $LILYPOND_GIT
-./autogen.sh --noconfigure
 git checkout dev/guile-v2-work
+./autogen.sh --noconfigure
 mkdir build/
 cd build/
 ../configure --enable-guile2
